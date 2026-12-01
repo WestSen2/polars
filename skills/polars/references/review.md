@@ -55,8 +55,10 @@ These are a tested combination, not minimum versions for every integration.
 
 ## Native validation and limits
 
-Run `python tests/run_all.py --isolated polars` from the repository. The suite
-checks leading-zero IDs, CSV record skipping and invalid casts; duplicate raw
+The recorded upstream review ran `python tests/run_all.py --isolated polars` in
+its original source repository. That `tests/` tree is not bundled in this
+standalone Kimi package, so do not run this command from the installed skill.
+The upstream suite checked leading-zero IDs, CSV record skipping and invalid casts; duplicate raw
 headers; null/NaN/infinity and statistical conventions; optimizer-preserving
 filters; expression contexts/pipe; join cardinality and as-of alignment;
 concatenation and eager/lazy pivots; window layout/time order; local
