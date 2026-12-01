@@ -1,0 +1,16 @@
+{
+  "displayName": "Polars 数据处理",
+  "shortDescription": "使用 Polars 构建高速本地数据工作流",
+  "longDescription": "使用 Polars 进行富有表现力的即时与延迟数据处理、查询优化、并行执行和流式处理，并与 Arrow 和 pandas 互操作。保留 Kimi 的执行能力，不沿用上游的只读工具限制。",
+  "developerName": "K-Dense Inc.；Kimi 移植：WestSen2",
+  "tryPrompts": [
+    "把这个 pandas 转换流程改写为高效的 Polars 延迟查询，并比较两者的结果。",
+    "使用 Polars 分析并优化这个本地 Parquet 数据处理工作流。"
+  ],
+  "skillOverrides": {
+    "polars": {
+      "displayName": "Polars 数据处理",
+      "description": "使用 Polars 构建高速本地数据工作流"
+    }
+  }
+}

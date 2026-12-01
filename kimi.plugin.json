@@ -1,0 +1,38 @@
+{
+  "$schema": "https://catalog.msh.team/misc/kimi.plugin.schema.json",
+  "name": "polars",
+  "version": "0.1.0",
+  "description": "Process local CSV, Parquet, JSON, and Arrow data with Polars expressions, lazy queries, streaming, and pandas migration guidance.",
+  "keywords": [
+    "Polars",
+    "DataFrame",
+    "Parquet",
+    "lazy queries",
+    "data processing"
+  ],
+  "author": "K-Dense Inc.; Kimi port by WestSen2",
+  "license": "MIT",
+  "skillInstructions": "",
+  "interface": {
+    "displayName": "Polars Data Processing",
+    "shortDescription": "Build fast local data workflows with Polars",
+    "longDescription": "Use Polars for expressive eager and lazy data processing, query optimization, parallel execution, streaming, and interoperability with Arrow and pandas. Keep execution available to Kimi and avoid the upstream read-only tool restriction.",
+    "developerName": "K-Dense Inc.; Kimi port by WestSen2",
+    "websiteURL": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/polars",
+    "iconUrl": "",
+    "category": "DEVELOPER",
+    "defaultLocale": "en-US",
+    "locales": "./locales/",
+    "tryPrompts": [
+      "Convert this pandas transformation to an efficient lazy Polars query and compare the results.",
+      "Profile and optimize this local Parquet processing workflow with Polars."
+    ],
+    "skillOverrides": {
+      "polars": {
+        "displayName": "Polars Data Processing",
+        "description": "Build fast local data workflows with Polars"
+      }
+    }
+  },
+  "skills": "./skills/"
+}
